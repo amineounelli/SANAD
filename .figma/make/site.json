@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A bilingual platform helping Tunisian women learn about their rights, share experiences safely, support one another, and find appropriate assistance.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
