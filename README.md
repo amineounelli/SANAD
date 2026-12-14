@@ -3,10 +3,7 @@
 **A space for listening, prevention and solidarity**
 *information · testimonies · mutual support · guidance to help*
 
-SANAD ("support" in Arabic) is a bilingual (Arabic RTL / French) web app prototype for women in Tunisia, whether or not they are facing violence. It brings together information, anonymous testimonies, community support and guidance to help services in one privacy-first experience.
-
-> **SANAD is not an emergency service.** In case of immediate danger, call **1899** (the national toll-free line) or the emergency services.
-> This is an academic prototype: all personas, testimonies and associations shown are fictional, and no real data is collected.
+SANAD is a bilingual (Arabic RTL / French) web app prototype for women in Tunisia, whether or not they are facing violence. It brings together information, anonymous testimonies, community support and guidance to help services in one privacy-first experience.
 
 ## About the project
 
